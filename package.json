@@ -1,0 +1,23 @@
+{
+  "name": "quotes-gallery",
+  "version": "1.0.0",
+  "description": "A modern quotes gallery web application using FreeAPI",
+  "main": "index.html",
+  "keywords": [
+    "quotes",
+    "gallery",
+    "react",
+    "tailwind",
+    "api"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "scripts": {
+    "start": "open index.html"
+  },
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "tailwindcss": "^3.0.0"
+  }
+}
